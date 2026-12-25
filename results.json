@@ -1,0 +1,36 @@
+[
+  {
+    "name": "Demo Student",
+    "registration": "SCTC-2026-001",
+    "course": "Computer Office Application",
+    "batch": "January 2026",
+    "exam": "Final Examination 2026",
+    "subjects": [
+      {
+        "name": "Computer Fundamentals",
+        "marks": 85,
+        "fullMarks": 100
+      },
+      {
+        "name": "Microsoft Word",
+        "marks": 90,
+        "fullMarks": 100
+      },
+      {
+        "name": "Microsoft Excel",
+        "marks": 88,
+        "fullMarks": 100
+      },
+      {
+        "name": "Microsoft PowerPoint",
+        "marks": 82,
+        "fullMarks": 100
+      },
+      {
+        "name": "Internet & Email",
+        "marks": 92,
+        "fullMarks": 100
+      }
+    ]
+  }
+]
