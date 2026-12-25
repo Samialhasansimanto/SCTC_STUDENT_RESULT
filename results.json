@@ -1,36 +1,80 @@
 [
   {
-    "name": "Demo Student",
-    "registration": "SCTC-2026-001",
-    "course": "Computer Office Application",
-    "batch": "January 2026",
-    "exam": "Final Examination 2026",
-    "subjects": [
-      {
-        "name": "Computer Fundamentals",
-        "marks": 85,
-        "fullMarks": 100
-      },
-      {
-        "name": "Microsoft Word",
-        "marks": 90,
-        "fullMarks": 100
-      },
-      {
-        "name": "Microsoft Excel",
-        "marks": 88,
-        "fullMarks": 100
-      },
-      {
-        "name": "Microsoft PowerPoint",
-        "marks": 82,
-        "fullMarks": 100
-      },
-      {
-        "name": "Internet & Email",
-        "marks": 92,
-        "fullMarks": 100
-      }
-    ]
+    "roll": "3026118704",
+    "name": "NADIA",
+    "obtained": 33,
+    "fullMarks": 60
+  },
+  {
+    "roll": "3026118702",
+    "name": "NURNAHAR",
+    "obtained": 37,
+    "fullMarks": 60
+  },
+  {
+    "roll": "3026118703",
+    "name": "MOSAMMOT YEAMIM AKTER",
+    "obtained": 48,
+    "fullMarks": 60
+  },
+  {
+    "roll": "3026154937",
+    "name": "TUHIDUL ISLAM",
+    "obtained": 27,
+    "fullMarks": 60
+  },
+  {
+    "roll": "3026118697",
+    "name": "SUMONA AKTER",
+    "obtained": 50,
+    "fullMarks": 60
+  },
+  {
+    "roll": "3026118700",
+    "name": "SADIKA AL SUFFAT",
+    "obtained": 31,
+    "fullMarks": 60
+  },
+  {
+    "roll": "3026118706",
+    "name": "HABIBA",
+    "obtained": 11,
+    "fullMarks": 60
+  },
+  {
+    "roll": "3026118698",
+    "name": "RIDWANUL HAQUE",
+    "obtained": 42,
+    "fullMarks": 60
+  },
+  {
+    "roll": "3026118701",
+    "name": "YASIN ARAFAT",
+    "obtained": 51,
+    "fullMarks": 60
+  },
+  {
+    "roll": "3026118705",
+    "name": "MST LAMIA TUBA",
+    "obtained": 26,
+    "fullMarks": 60
+  },
+  {
+    "roll": "3026118707",
+    "name": "MST. FARJANA AKTER",
+    "obtained": "ABSENT",
+    "fullMarks": 60
+  },
+  {
+    "roll": "3026154936",
+    "name": "MD. TANVIR AHMED SHAJID",
+    "obtained": "ABSENT",
+    "fullMarks": 60
+  },
+  {
+    "roll": "3026118699",
+    "name": "OMOR MRIDHA",
+    "obtained": "ABSENT",
+    "fullMarks": 60
   }
 ]
